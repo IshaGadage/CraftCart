@@ -38,7 +38,7 @@ Follow these steps to get KSHMR up and running on your local machine:
 
 2. Navigate to the project directory:
    ```bash
-   cd KSHMR
+   cd craftcard
    ```
 
 3. Set up the database:
