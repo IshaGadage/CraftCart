@@ -21,7 +21,7 @@ CraftCard is an online e-commerce platform designed to showcase and sell beautif
 
 ## 🚀 Getting Started
 
-Follow these steps to get KSHMR up and running on your local machine:
+Follow these steps to get carftcard and running on your local machine:
 
 ### Prerequisites
 
